@@ -6,6 +6,7 @@
 - **提案者:** ChatGPT
 - **対象:** LYNX Core
 - **状態:** Muse案へのレビューとマキナの応答を踏まえた独立提案。採択済み仕様・実装仕様・検証結果ではない。
+- **Evolution:** 2026-12-27 初版作成、および変更履歴の追記。詳細は末尾。
 
 ---
 
@@ -446,3 +447,63 @@ D-Sの説明では、フレーム、部分集合への基本質量割当、Belie
 - IEEE Technology Navigator, Evidence Theory: https://technav.ieee.org/topic/evidence-theory/
 - Glenn Shafer, foundational overview / belief functions: https://www.docenti.unina.it/webdocenti-be/allegati/materiale-didattico/74276
 - Sandia, Theory and Methods for Uncertainty Quantification, Dempster–Shafer section: https://www.sandia.gov/app/uploads/sites/241/2023/03/Theory-6.15.0.pdf
+
+
+---
+
+## Evolution（変更履歴）
+
+### 2026-12-27 初版作成（ChatGPT）
+
+**背景**
+
+MuseのLYNX Core骨格案に対するChatGPTレビューと、マキナによる設計方向の確認を受け、Muse案とは独立したCore設計案を作成した。マキナからは、思想の整合だけでなく実現性と汎用性を検討し、特にDempster–Shafer理論の扱いはChatGPTに裁量を与えたうえで、独自の設計上の面白さを示すよう依頼された。
+
+**作成した内容**
+
+1. 不確実性を単一スコアに集約せず、原因・由来・適用範囲を追跡する「不確実性地図」という設計比喩を提示した。
+2. 観測欠損、観測品質、解釈の曖昧さ、仮説競合、モデル不足、時間的陳腐化、対象自体の変動を区別する案を示した。
+3. 共通Coreの意味原則と、Chat / Physicalの用途別拡張を分ける案を提示した。
+4. 観測・解釈・仮説・証拠リンク・評価・改訂を、直線的な処理列ではなく関係として保持する考え方を示した。
+5. ProvenanceとDependencyを分離し、同じ元情報に依存する推定を独立証拠として重複計上しない方針を示した。
+6. Bayesian / Fuzzy / D-Sを独立した評価レンズとして整理した。特にD-Sについて、識別フレーム、BPA、Belief / Plausibility、Uncommitted Mass、Conflict、証拠依存とフレーム不足の注意点を記載した。
+7. PhysicalにおけるHost、LYNX Physical、専門モデル、低位制御、安全系の責任境界を整理した。
+8. 人間のフィードバック、CLAY / C2Eから引き継ぐ設計上の注意、失敗記録、初期検証シナリオを追加した。
+
+**維持したもの・変更しなかったもの**
+
+- Museの元のCore骨格を上書き・削除しない。
+- マキナの設計思想文書を変更しない。
+- Second FrameをLYNXに吸収せず、統合方式も決めない。
+- MREの意味・所有者・保存先を推測で確定しない。
+- Core / Chat / PhysicalのAPI、実装構造、データベースを決めない。
+- 三理論の数式・閾値・実装採用を決定しない。
+- 実装・動作性能・安全性の検証を行ったとは主張しない。
+
+**未確定事項**
+
+- Muse案と本提案のどの要素を共通方針として採用するか。
+- 不確実性の分類をどの程度まで共通化するか。
+- Provenance / Dependency / Evidence Linkの最小表現。
+- D-Sの適用対象、フレーム定義、質量割当、競合処理をどの失敗事例で検証するか。
+- Physicalの安全系と人間の指示・承認の具体的な責任境界。
+- 保存・同意・共有・訂正・削除の所有者と伝播方式。
+
+この初版は独立した提案であり、Muse案より優れていると実証したものではない。採択・統合は設計者の判断待ちとする。
+
+### 2026-12-27 変更履歴の追記（ChatGPT）
+
+**理由**
+
+マキナから、文書を作成・変更する際にはEvolutionに変更の痕跡を残すよう指示があった。MuseのPR #6では、Muse案に変更理由・変更内容・維持した内容・未確定事項を記録するEvolutionが追加された。一方、ChatGPTの初版文書には作成日と状態はあったが、同等の履歴節がなかったため、本節を追記した。
+
+**変更内容**
+
+- 文書ヘッダーにEvolutionの存在を示す行を追加した。
+- 初版作成時の背景、設計意図、変更・追加した論点、維持した境界、未確定事項を本節に記録した。
+
+**今回変更していないもの**
+
+- 本文の設計内容は変更していない。
+- Muse案、マキナ設計思想、他の文書は変更していない。
+- 本提案の採択状態や実装状態は変更していない。
