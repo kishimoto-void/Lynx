@@ -13,7 +13,7 @@ This file records explicit project directions and decisions. A debate agreement,
 | Design Architect name | Adopted | フィギュラス・マキナ (Figulus Makina); everyday name MAKINA. |
 | General-purpose hypothesis-retention purpose | Owner-directed design philosophy | LYNX is not limited to user-preference personalization. |
 | Common LYNX Core | Owner-directed architecture direction | Shared principles for hypothesis retention, uncertainty, provenance, scope, alternatives, and revision. |
-| LYNX Chat | Owner-directed architecture direction | Host LLM is the conversational / cognitive主体; LYNX Chat is a support module. |
+| LYNX Chat | Owner-directed architecture direction | Host LLM is the primary conversational and cognitive decision-maker; LYNX Chat is a support module. |
 | LYNX Physical | Owner-directed architecture direction | A specialized physical-domain track; distinct from Chat in responsibility and output. |
 | Chat / Physical implementation split | Direction established; topology undecided | Separate specialization is intended; repository, package, process, and API boundaries remain open. |
 | Second Frame relationship | Potential application context | LYNX Physical may support it; Second Frame's physical modules and control responsibilities are not absorbed by default. |
