@@ -1,2 +1,7 @@
 # Lynx
-Personalization Engine (provisional name: Lynx)
+
+Lynx（仮称）は、Personalization Engine の独立リポジトリとして新設されたプロジェクトです。
+
+- デザイン設計者: フィギュラス・マキナ
+- 現時点では設計検討段階であり、仕様・実装は未確定です。
+- CLAY / C2E との責務境界は未確定です。
