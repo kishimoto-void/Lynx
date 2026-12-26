@@ -1,50 +1,52 @@
 # LYNX
 
 **Pronunciation:** Links  
-**Project focus:** Hypothesis-driven analytical reasoning and personalization research.
+**Project focus:** General-purpose hypothesis retention and uncertainty-aware reasoning research, with Chat and Physical application tracks.
 
-LYNX is an independent research and design space for exploring how a system can handle observations, contextual signals, evidence, uncertainty, and revisable hypotheses without prematurely turning them into fixed user profiles.
+LYNX is an independent research and design project for systems that preserve hypotheses, uncertainty, evidence provenance, applicability scope, alternatives, and revision history rather than prematurely converting incomplete observations into fixed facts.
 
-The first relocated workstream is the **Personalization Engine** proposal, originally explored inside the C2E design work and now maintained independently.
-
-## Current status
-
-- **Stage:** Concept / design research.
-- **Implementation:** No standalone production runtime is claimed.
-- **Validation:** The proposed behavior and practical value remain to be tested.
-- **Theory selection:** Bayesian updating, fuzzy logic, and Dempster–Shafer evidence theory are candidates with distinct roles. The project does not assume all three must be implemented.
-- **Decision status:** Drafts and debate records are research inputs, not automatically adopted specifications.
+Its scope is broader than user-preference personalization. The same core principles may apply to conversation, physical objects, environments, work states, and embodied interaction. Application-specific systems must still be specialized for their own inputs, outputs, constraints, and responsibilities.
 
 ## Start here
 
-1. [Project scope](docs/PROJECT_SCOPE.md)
-2. [Documentation index](docs/README.md)
-3. [Personalization Engine design proposal](docs/design/PERSONALIZATION_ENGINE_DESIGN_v0.1-draft.md)
-4. [Development roadmap](docs/roadmap/PERSONALIZATION_ENGINE_ROADMAP_v0.1-draft.md)
-5. [Debate 03 — Personalization Engine](docs/debates/DEBATE_03_PERSONALIZATION_ENGINE_2026-12-25.md)
+1. [Makina's design philosophy and architecture direction](docs/design/MAKINA_LYNX_DESIGN_PHILOSOPHY_v0.1-draft_2026-12-26.md)
+2. [Project scope](docs/PROJECT_SCOPE.md)
+3. [Documentation index](docs/README.md)
+4. [Personalization Engine design proposal](docs/design/PERSONALIZATION_ENGINE_DESIGN_v0.1-draft.md)
+5. [Development roadmap](docs/roadmap/PERSONALIZATION_ENGINE_ROADMAP_v0.1-draft.md)
 6. [Open questions](docs/OPEN_QUESTIONS.md)
+
+## Current status
+
+- **Stage:** Concept and architecture research.
+- **Architecture direction:** A common LYNX Core with specialized Chat and Physical tracks.
+- **LYNX Chat:** Host LLM-led; LYNX provides hypothesis-retention and assessment support.
+- **LYNX Physical:** A physically specialized track for uncertainty-aware assessment and continuous operating-condition candidates; physical execution and safety control remain separate responsibilities.
+- **Second Frame:** A potential physical application context, not a subsystem absorbed into LYNX by default.
+- **Implementation:** No standalone production runtime is claimed.
+- **Validation:** Behavioral, physical, and safety validation remain future work.
+- **Theory selection:** Bayesian updating, fuzzy logic, and Dempster–Shafer evidence theory are candidates with distinct roles. Their use is conditional, not mandatory in every case.
 
 ## Design Architect
 
 **フィギュラス・マキナ (Figulus Makina)**  
 Public / everyday name: **MAKINA**
 
-Japanese name order is used: family name first, given name second.
-
 ## Working principles
 
-- Keep observation separate from interpretation.
-- Keep hypotheses revisable and preserve counterexamples.
-- Do not mistake Bayesian probability, fuzzy membership, and D-S belief/plausibility for interchangeable quantities.
-- Preserve uncertainty, conflict, and ignorance instead of forcing a single score.
-- Treat current explicit instructions as current instructions, not as probabilistic profile updates.
-- Prefer a simple evidence ledger and a Host-only baseline before adding mathematical machinery.
-- Add complexity only when a concrete failure case demonstrates a need.
+- Preserve hypotheses, uncertainty, applicability scope, provenance, and alternatives.
+- Keep observation, interpretation, instruction, authorization, and execution distinct.
+- Do not convert one observation into a broader or exclusive preference without evidence.
+- Keep Bayesian, fuzzy, and Dempster–Shafer reasoning within distinct boundaries.
+- Use continuous ranges and gradual adaptation where the application requires them; do not confuse a fuzzy assessment with a physical control command.
+- Keep physical execution and safety control independent from LLM inference and preference estimation.
+- Prefer simple qualitative retention before adding mathematical machinery.
+- Treat doing nothing, abstaining, or handing control back as valid outcomes.
 - Do not claim implementation, runtime behavior, or empirical improvement without corresponding evidence.
 
 ## Repository map
 
-```text
+~~~text
 LYNX/
 ├── README.md
 ├── docs/
@@ -60,6 +62,6 @@ LYNX/
 └── tests/
     ├── README.md
     └── SCENARIO_TEMPLATE.md
-```
+~~~
 
 This repository is intentionally allowed to remain incomplete while the model, responsibilities, and evidence requirements are being examined.
