@@ -7,8 +7,9 @@
 3. [Debate 03](debates/DEBATE_03_PERSONALIZATION_ENGINE_2026-12-25.md) — independent arguments, concerns, and unresolved issues.
 4. [Initial three-theory skeleton](theory/THREE_THEORY_SKELETON_MUSE_2026-12-25.md) — first Muse proposal.
 5. [Revised three-theory skeleton v0.2](theory/THREE_THEORY_SKELETON_v0.2-draft_MUSE_2026-12-26.md) — later refinement.
-6. [Development roadmap](roadmap/PERSONALIZATION_ENGINE_ROADMAP_v0.1-draft.md) — proposed phases and exit criteria.
-7. [Open questions](OPEN_QUESTIONS.md) — issues that must not be silently resolved by inference.
+6. [Hypothesis retention, theory boundaries, and Muse skeleton review](theory/HYPOTHESIS_RETENTION_AND_THEORY_BOUNDARIES_v0.1-draft_2026-12-26.md) — ChatGPT's problem framing, Makina's review and direction, and a structured review of Muse v0.2.
+7. [Development roadmap](roadmap/PERSONALIZATION_ENGINE_ROADMAP_v0.1-draft.md) — proposed phases and exit criteria.
+8. [Open questions](OPEN_QUESTIONS.md) — issues that must not be silently resolved by inference.
 
 ## Document status conventions
 
