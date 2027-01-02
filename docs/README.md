@@ -14,6 +14,10 @@
 10. [Development roadmap](roadmap/PERSONALIZATION_ENGINE_ROADMAP_v0.1-draft.md) — proposed phases and exit criteria.
 11. [Open questions](OPEN_QUESTIONS.md) — issues that must not be silently resolved by inference.
 
+## Idea collection
+
+- [LYNX Idea Collection](ideas/LYNX_IDEA_COLLECTION.md) — non-normative idea notes, beginning with two-sided margin as space for uncertainty and possibility.
+
 ## Document status conventions
 
 - **Draft / proposal:** A candidate for discussion; not adopted.
